@@ -3,3 +3,4 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .comments [hidden]{display:none}
 
+.comments details{margin-top:20px}.comments summary{color:var(--cyan);cursor:pointer;width:fit-content}.comments summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.comments details ol:empty{display:none}

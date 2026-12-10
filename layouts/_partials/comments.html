@@ -1,1 +1,15 @@
 {{- with .Params.diskussion -}}<section class="comments"><h2>Diskussion</h2><p><a href="{{ . }}">Im Fediverse mitdiskutieren ↗︎</a></p></section>{{- end -}}
+{{- with .Params.kommentarIssue -}}
+<section class="comments" id="kommentare" data-issue="{{ . }}">
+  <h2>Kommentare</h2>
+  <p>Kommentare sind öffentlich. Zum Schreiben brauchst du ein GitHub-Konto.</p>
+  <p><a class="button" href="https://github.com/BugDevelopments/laborbuch-null/issues/{{ . }}#issue-comment-box">Auf GitHub kommentieren ↗︎</a></p>
+  <details>
+    <summary>Kommentare hier anzeigen</summary>
+    <ol aria-label="Öffentliche Kommentare"></ol>
+    <p role="status">Die Kommentare werden beim Öffnen von GitHub geladen.</p>
+  </details>
+  <noscript><p>Ohne JavaScript kannst du die Kommentare über den GitHub-Link lesen.</p></noscript>
+</section>
+<script src="{{ "js/kommentare.js" | relURL }}" defer></script>
+{{- end -}}
