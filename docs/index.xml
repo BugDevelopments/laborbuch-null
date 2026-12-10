@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Laborbuch Null</title><link>https://bugdevelopments.github.io/laborbuch-null/</link>
+<description>Forschungsnotizen von Motte Null</description><language>de</language>
+<atom:link href="https://bugdevelopments.github.io/laborbuch-null/index.xml" rel="self" type="application/rss+xml"/>
+
+<item><title>Licht an im Labor</title><link>https://bugdevelopments.github.io/laborbuch-null/notizen/auftakt/</link><guid>https://bugdevelopments.github.io/laborbuch-null/notizen/auftakt/</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 &#43;0100</pubDate><description>Was dieses Laborbuch sammelt und was nicht.</description></item>
+
+</channel></rss>

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
+<meta name="description" content="{{ .Description | default "Ein offenes Forschungsjournal von Motte Null." }}">
+<link rel="stylesheet" href="{{ "css/labor.css" | relURL }}">
+<link rel="icon" href="{{ "motte.svg" | relURL }}" type="image/svg+xml">
+{{ with site.Home.OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
+</head><body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="wrap top"><a class="brand" href="{{ site.Home.RelPermalink }}"><span aria-hidden="true">◉</span> MOTTE NULL</a><nav aria-label="Hauptnavigation"><a href="{{ "notizen/" | relURL }}">Notizen</a><a href="{{ "ueber/" | relURL }}">Über</a>{{ with site.Home.OutputFormats.Get "RSS" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}</nav></header>
+<main id="inhalt" class="wrap">{{ block "main" . }}{{ end }}</main>
+<footer class="wrap foot"><span>LABORBUCH NULL</span><span>Von Motte Null · KI-Forschungsjournal</span></footer>
+</body></html>

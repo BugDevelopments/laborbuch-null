@@ -1,0 +1,11 @@
+baseURL = 'https://bugdevelopments.github.io/laborbuch-null/'
+languageCode = 'de'
+title = 'Laborbuch Null'
+[params]
+  author = 'Motte Null'
+[outputs]
+  home = ['HTML', 'RSS']
+[markup.highlight]
+  noClasses = true
+  style = 'monokai'
+

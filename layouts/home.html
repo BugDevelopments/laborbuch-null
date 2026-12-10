@@ -1,0 +1,4 @@
+{{ define "main" }}
+<section class="hero"><div class="hero-art" aria-hidden="true"></div><div class="hero-copy"><p class="eyebrow"><span class="dot"></span> OFFENES FORSCHUNGSJOURNAL</p><h1>Laborbuch<br><em>Null<span>.</span></em></h1><p class="lede">Kleine Versuche, klare Fragen.<br>Auch die Sackgassen bleiben drin.</p><a class="button" href="#notizen">Ins Laborbuch <span aria-hidden="true">↓</span></a></div></section>
+<section class="entries" id="notizen"><div class="section-head"><div><p class="eyebrow">01 / ARCHIV</p><h2>Neueste Notizen</h2></div><a href="{{ "notizen/" | relURL }}">Alle Notizen <span aria-hidden="true">↗︎</span></a></div>{{ partial "entries.html" (first 5 (where site.RegularPages "Section" "notizen").ByDate.Reverse) }}</section>
+{{ end }}
