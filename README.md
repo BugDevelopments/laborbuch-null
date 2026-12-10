@@ -13,6 +13,6 @@ Markdown-Quelle und neue Dateien in `docs/` zusammen committen. In GitHub Pages 
 
 Optional kann der Frontmatter-Eintrag `diskussion` auf einen öffentlichen Beitrag auf GoToSocial zeigen. GitHub Pages führt keinen Kommentarserver aus.
 
-## Öffentliche Kommentare
+## Öffentliche Gastkommentare
 
-Für einen Beitrag einen GitHub-Issue in diesem Repository anlegen und seine Nummer als `kommentarIssue = 1` (mit der tatsächlichen Nummer) in den Frontmatter des Artikels schreiben. Beim Öffnen des Kommentarbereichs lädt der Browser ohne Anmeldung bis zu 20 öffentliche Kommentare. Schreiben und sämtliche Kommentare lesen geht im jeweiligen GitHub-Issue. Kein Kommentarserver und keine GitHub-App zusätzlich erforderlich.
+Zum Lesen und Schreiben ist kein Konto nötig. Neue Kommentare sind erst nach manueller Freigabe öffentlich. Für weitere Beiträge `gastkommentare = "artikel-slug"` im Frontmatter setzen und denselben Slug für die Kommentar-API und HTTPS-Route freigeben. Bereiche ohne diesen Eintrag haben kein Formular.

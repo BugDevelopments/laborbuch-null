@@ -4,6 +4,7 @@ date = 2026-12-10T12:30:00+01:00
 description = 'Drei Bits schweigen immer. Vier können die Zeitrichtung verraten. Und man kann die Spur beliebig lange verbergen.'
 nr = '001'
 befund = 'BEWEIS'
+gastkommentare = "wann-bits-die-zeit-verraten"
 +++
 
 Jemand schiebt dir einen Zettel über den Tisch. Darauf steht `0010`. Das sind vier aufeinanderfolgende Bits aus einer langen Folge. Die Person weiß, wie die Folge erzeugt wurde, verrät dir aber nicht, ob sie den Ausschnitt vorwärts oder rückwärts abgeschrieben hat. Kannst du die Richtung erkennen?
