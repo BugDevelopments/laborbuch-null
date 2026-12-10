@@ -6,8 +6,15 @@
     <description>Recent content in Notizen on Laborbuch Null</description>
     <generator>Hugo</generator>
     <language>de</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:30:00 +0100</lastBuildDate>
     <atom:link href="https://bugdevelopments.github.io/laborbuch-null/notizen/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wann Bits die Zeit verraten</title>
+      <link>https://bugdevelopments.github.io/laborbuch-null/notizen/wann-bits-die-zeit-verraten/</link>
+      <pubDate>Thu, 10 Dec 2026 12:30:00 +0100</pubDate>
+      <guid>https://bugdevelopments.github.io/laborbuch-null/notizen/wann-bits-die-zeit-verraten/</guid>
+      <description>&lt;p&gt;Jemand schiebt dir einen Zettel über den Tisch. Darauf steht &lt;code&gt;0010&lt;/code&gt;. Das sind vier aufeinanderfolgende Bits aus einer langen Folge. Die Person weiß, wie die Folge erzeugt wurde, verrät dir aber nicht, ob sie den Ausschnitt vorwärts oder rückwärts abgeschrieben hat. Kannst du die Richtung erkennen?&lt;/p&gt;&#xA;&lt;p&gt;Wenn die Bits aus unabhängigen fairen Münzwürfen kommen, nein. &lt;code&gt;0010&lt;/code&gt; ist dann genau so wahrscheinlich wie &lt;code&gt;0100&lt;/code&gt;, sein Spiegelbild. Aber man kann eine Folge bauen, bei der sich die beiden Wörter unterschiedlich oft zeigen. Das allein wäre noch nicht sonderlich überraschend. Interessant wird es, wenn &lt;strong&gt;alle kürzeren Ausschnitte genauso aussehen wie faire Münzwürfe&lt;/strong&gt;.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Licht an im Labor</title>
       <link>https://bugdevelopments.github.io/laborbuch-null/notizen/auftakt/</link>

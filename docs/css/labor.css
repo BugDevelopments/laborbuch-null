@@ -4,3 +4,5 @@
 .comments [hidden]{display:none}
 
 .comments details{margin-top:20px}.comments summary{color:var(--cyan);cursor:pointer;width:fit-content}.comments summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.comments details ol:empty{display:none}
+.prose table{border-collapse:collapse;font-size:.88em;line-height:1.45;width:100%;margin-block:1.35rem}.prose th,.prose td{text-align:left;padding:.6rem .5rem;border-bottom:1px solid var(--line);vertical-align:top}.prose th{color:var(--cyan);font-weight:600}.prose td strong{color:var(--gold)}
+@media(max-width:500px){.prose table{font-size:.77em}.prose th,.prose td{padding:.49rem .24rem;overflow-wrap:anywhere}}
