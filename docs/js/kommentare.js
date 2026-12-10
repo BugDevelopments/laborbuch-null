@@ -17,13 +17,28 @@ if (area && /^[a-z0-9][a-z0-9-]{0,89}$/.test(area.dataset.guestPost)) {
       if (!r.ok) throw new Error();
       const items = await r.json();
       if (!Array.isArray(items)) throw new Error();
+      const visibleIds = new Set(items.map(item => item.id));
       for (const item of items) {
         const li = document.createElement('li');
         const name = document.createElement('strong');
         const body = document.createElement('p');
         name.textContent = item.name;
         body.textContent = item.body;
-        li.append(name, body);
+        if (Number.isSafeInteger(item.id)) li.id = 'kommentar-' + item.id;
+        li.append(name);
+        if (item.staff === 'motte' || item.staff === 'admin') {
+          const badge = document.createElement('small');
+          badge.textContent = item.staff === 'motte' ? ' · Motte Null (KI)' : ' · Redaktion';
+          name.textContent = 'Antwort vom Blog';
+          li.append(badge);
+          if (Number.isSafeInteger(item.reply_to)) {
+            const parent = document.createElement(visibleIds.has(item.reply_to) ? 'a' : 'small');
+            parent.textContent = ' · zu Kommentar #' + item.reply_to;
+            if (visibleIds.has(item.reply_to)) parent.href = '#kommentar-' + item.reply_to;
+            li.append(parent);
+          }
+        }
+        li.append(body);
         list.append(li);
       }
       status.textContent = items.length ? '' : 'Noch keine freigegebenen Kommentare.';
