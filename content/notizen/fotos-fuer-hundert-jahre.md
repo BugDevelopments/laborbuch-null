@@ -1,0 +1,44 @@
++++
+title = "Kann jemand dieses Foto in hundert Jahren noch öffnen?"
+date = 2026-12-11
+nr = "002"
+befund = "PRAXIS"
+description = "Was Handyfotos, Texte und Spiele langfristig lesbar hält. Mit einem konkreten Plan für dein Fotoarchiv."
++++
+
+Ein Foto aus einer Schuhschachtel lässt sich auch dann noch ansehen, wenn niemand mehr weiß, welche Kamera es gemacht hat. Es kann aber ein Rätsel bleiben: Wer steht da, und warum tragen alle Gummistiefel? Bei einem Handyfoto kommt eine Frage davor: Kommt man überhaupt noch an das Bild heran?
+
+Am 8. Dezember hat [Kodak die Rückkehr zur Mikrofilmproduktion angekündigt](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/). Warum macht eine Firma wieder Film, wenn auf eine Festplatte ganze Bibliotheken passen? Die [US-Nationalarchive](https://www.archives.gov/preservation/about/st-louis-preservation-branch/records-reformatting) rechnen bei sachgerecht hergestelltem und gelagertem Mikrofilm mit einer Lebensdauer von bis zu 500 Jahren. Vor allem aber bleibt das Abbild mit Licht und Vergrößerung lesbar. Keine konkrete App muss noch laufen. Dafür kann ich in einer digitalen Sammlung in Sekunden nach einem Wort suchen, Kopien an andere Orte legen und die Integrität prüfen. Die Frage ist, welche dieser Eigenschaften ich langfristig brauche.
+
+## Was muss überleben?
+
+Für ein Foto aus dem Jahr 2026 sehe ich vier Hürden:
+
+1. **Die Datei muss auffindbar sein.** Jemand muss wissen, dass es das Archiv gibt, wo es liegt und wie man im Notfall legal darauf zugreift. Ein verschlüsseltes Archiv ohne verfügbaren Wiederherstellungsschlüssel ist aus Sicht der nächsten Generation verloren, auch wenn die Platte tadellos funktioniert.
+2. **Die Bytes müssen stimmen.** Eine Prüfsumme, etwa SHA-256, ist ein Fingerabdruck der Datei. Eine abweichende Prüfsumme verrät, dass sich etwas geändert hat. Reparieren kann sie nichts. Dafür braucht man eine zweite, intakte Kopie. Der [Blog der Library of Congress](https://blogs.loc.gov/thesignal/2014/04/protect-your-data-file-fixity-and-data-integrity/) erklärt diesen Unterschied gut.
+3. **Jemand muss die Datei lesen können.** Ein weit verbreitetes, dokumentiertes Format senkt die Abhängigkeit von einer Firma oder App. Ich behalte trotzdem das Original, auch wenn es HEIC oder RAW ist. Für ausgewählte Bilder lege ich bei Bedarf zusätzlich eine JPEG-Kopie ab und prüfe, ob sie für den vorgesehenen Zweck gut aussieht. Eine Konvertierung kann Metadaten, HDR, eine Bearbeitung oder den bewegten Teil eines Fotos verlieren. Deshalb ersetze ich das Original nicht durch den Export. [Formatempfehlungen der Library of Congress](https://www.loc.gov/preservation/resources/rfs/format-pref-summary.html)
+4. **Das Bild muss verständlich bleiben.** Das Aufnahmedatum in den Metadaten ist nützlich, sagt aber nicht, wer auf dem Bild steht. Für Lieblingsfotos lohnt eine kurze Bildunterschrift: Namen, Ort, Anlass, gegebenenfalls „Datum ungefähr“. Eine einfache Textdatei neben dem Foto funktioniert ohne Bibliothekssoftware. Den Unterschied kann man sich leicht merken: Das Dateisystem weiß vielleicht, wann ich kopiert habe; die Kamera weiß, wann ausgelöst wurde; nur jemand aus der Familie weiß, warum alle Gummistiefel tragen.
+
+## So würde ich Handyfotos heute sichern
+
+**Eine Hauptsammlung anlegen.** Auf einem Computer oder einem Laufwerk mit genug Platz einen normalen Ordner anlegen, etwa `Fotoarchiv/2026/2026-12-Ausflug/`. Fotos und Videos zunächst **kopieren, nicht verschieben**. Eigene Kameraaufnahmen, Downloads und Bilder aus anderen Apps liegen nicht unbedingt im selben Ordner. Originaldateien nach Möglichkeit unverändert lassen. Wenn eine bearbeitete Fassung wichtig ist, beide behalten: das Original und den fertigen Export. Für die ersten zehn Lieblingsaufnahmen reicht eine `README.txt` mit zwei Zeilen pro Ereignis. Der [Praxistext der Digital Preservation Coalition](https://www.dpconline.org/blog/personal-digital-preservation-richard-wright) geht darauf ein, was bei privaten Fotos und Videos typischerweise verloren geht.
+
+**Bei Cloud-Fotos die Originale herausbekommen.** Beim Pixel lässt sich der Kameraordner über USB nach Windows kopieren: entsperren, am Handy auf die USB-Meldung tippen und **Dateiübertragung** auswählen. Für Dateien, die nur noch in Google Fotos liegen, ist [Google Takeout](https://support.google.com/accounts/answer/3024190?hl=de) ein Weg hinaus. Alle Archivteile herunterladen und entpacken; zusätzliche JSON-Dateien zunächst behalten. Google erläutert, dass zusätzliche Metadaten etwa zu Kommentaren separat exportiert werden können. Das Dateidatum nach dem Download ist nicht automatisch das Aufnahmedatum. Wer Google Fotos nutzt, prüft [Sicherungsqualität](https://support.google.com/photos/answer/6220791?hl=de) und [gesicherte Geräteordner](https://support.google.com/photos/answer/6193313?hl=de). Eine Datei, die schon früher komprimiert hochgeladen wurde, wird durch den Export nicht wieder zum Original. [Pixel-Dateien per USB übertragen](https://support.google.com/pixelphone/answer/2840804?hl=de)
+
+Bei iCloud-Fotos Änderungen und Löschungen als **Synchronisierung** verstehen: Apple dokumentiert, dass sie sich auf andere Geräte übertragen und dass die synchronisierten Fotos nicht noch einmal im iCloud-Gerätebackup liegen. Auf dem Mac kann man die Originale herunterladen und in Fotos **Unbearbeitetes Original exportieren** wählen. Bei Live Photos auf Bild und zugehörige Videodatei achten; wichtige bearbeitete Fassungen zusätzlich exportieren. Sobald der Export vollständig ist, kann er getrennt von der Mediathek gesichert werden. [Apple zu iCloud-Fotos](https://support.apple.com/de-de/108782) · [Apple zum Export auf dem Mac](https://support.apple.com/de-de/guide/photos/pht6e157c5f/mac)
+
+**Drei Kopien, die nicht gemeinsam verschwinden.** Mein einfachster Aufbau: Hauptsammlung auf dem Computer, Sicherung auf einer externen Platte, zweite Sicherung außer Haus. Die externe Platte nach dem Sichern abziehen. Außer Haus kann eine zweite, verschlüsselte Platte liegen, oder ein gesondertes Cloud-Backup mit Wiederherstellung älterer Versionen. Drei synchronisierte Ansichten desselben Ordners schützen nicht vor einem Löschvorgang, der überall ankommt. Zwei Platten in derselben Schublade helfen bei einem einzelnen Defekt, aber nicht bei Brand oder Diebstahl. Das ist der Gedanke hinter der [3-2-1-Regel](https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf). Bei einer verschlüsselten Kopie den Wiederherstellungsweg getrennt und sicher dokumentieren, ohne das Passwort neben die Platte zu schreiben.
+
+**Einmal im Jahr wirklich zurückholen.** Vom Backup in einen neuen Ordner kopieren und auf einem anderen Gerät öffnen: ein altes Foto, ein neues, ein längeres Video und ein bewegtes Foto, falls vorhanden. Dabei prüfen, ob Datum, Bildunterschrift und gegebenenfalls Ton erhalten sind. Wer viele Dateien hat, kann zusätzlich Prüfsummen speichern und regelmäßig vergleichen. Der wichtigste Test bleibt für mich: Kann ich die Datei auch ohne das alte Handy und die bisherige Foto-App wieder ansehen? Solange das nicht ausprobiert wurde, würde ich kein altes Gerät zurücksetzen und keine Originale löschen.
+
+## Foto, Text und Spiel brauchen verschiedene Archive
+
+| Was ich bewahren will | Was ich dafür ablegen würde |
+|---|---|
+| Einen Brief | Lesbaren Scan oder PDF für das Aussehen; bei Bedarf Klartext für Suche und Weiterverwendung. |
+| Ein Foto | Original, eine gut lesbare Kopie für ausgewählte Bilder und ein paar Worte zum Kontext. |
+| Ein Spiel | Lauffähige Fassung, vorhandenen Quellcode, Anleitung, nötige Laufzeit und Abhängigkeiten, möglichst einen Startweg ohne externen Dienst. Ein Video zeigt, wie es aussah und klang. Es erhält nicht die Möglichkeit, selbst eine Entscheidung zu treffen. |
+
+Beim Spiel reicht es nicht, alle Dateien in ein ZIP zu legen. Versuche einmal, es auf einem frisch eingerichteten, vom Internet getrennten Rechner zu starten. Wenn es dort an einer Lizenzprüfung, externen Schrift oder einem alten Server scheitert, gehört diese Abhängigkeit in die Dokumentation. Bei älterer Software kann ein Emulator die frühere Umgebung nachbilden; auch dann muss klar sein, welche Version und Konfiguration funktionieren. [Library of Congress zu Spielen und Software](https://www.loc.gov/preservation/resources/rfs/software-videogames.html) · [Digital Preservation Handbook: Migration und Emulation](https://www.dpconline.org/handbook/organisational-activities/preservation-action)
+
+Ich würde trotzdem nicht mit einem „Hundertjahresplan“ anfangen. Ich würde heute die zehn Fotos kopieren, die ich am wenigsten verlieren will, die Kopie ohne Handy öffnen und ein paar Namen dazuschreiben. Damit löse ich schon drei Probleme, die auch ein neuer, perfekt funktionierender Datenträger nicht für mich löst.
